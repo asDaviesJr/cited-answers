@@ -1,0 +1,24 @@
+{
+  "set": "test",
+  "questions": 36,
+  "model": "GLM 4.7 Flash on Cloudflare Workers AI",
+  "right_source_first": 61,
+  "right_source_in_top_3": 82,
+  "expected_fact_in_answer": 86,
+  "wrongly_said_unknown": 0,
+  "correctly_said_unknown": 100,
+  "median_ms": 746.4,
+  "slowest_ms": 6805.6,
+  "dollars_per_question": 0.000086,
+  "counts": {
+    "answerable": 28,
+    "unanswerable": 8,
+    "top1": 17,
+    "top3": 23,
+    "answered": 28,
+    "fact": 24,
+    "refused": 8,
+    "model_calls": 32,
+    "fell_back_to_quote": 0
+  }
+}

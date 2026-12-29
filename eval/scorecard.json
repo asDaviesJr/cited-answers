@@ -1,0 +1,24 @@
+{
+  "set": "test",
+  "questions": 36,
+  "model": "none (quotes the guides)",
+  "right_source_first": 61,
+  "right_source_in_top_3": 82,
+  "expected_fact_in_answer": 36,
+  "wrongly_said_unknown": 29,
+  "correctly_said_unknown": 88,
+  "median_ms": 0.2,
+  "slowest_ms": 1.5,
+  "dollars_per_question": 0,
+  "counts": {
+    "answerable": 28,
+    "unanswerable": 8,
+    "top1": 17,
+    "top3": 23,
+    "answered": 20,
+    "fact": 10,
+    "refused": 7,
+    "model_calls": 0,
+    "fell_back_to_quote": 0
+  }
+}
